@@ -1,0 +1,57 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* image animation effect */
+.animated-img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  animation: float 3s ease-in-out infinite; /* Apply floating animation */
+}
+
+/* keyframes for smooth up-down floating motion */
+@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* button transition effect */
+
+.button-container {
+  margin-top: 20px; /* adds space between image and button */
+}
+
+/*style for button*/
+.grow-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 15px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.5s ease, transform 0.3s ease; /* smooth transition for color and size */
+}
+
+
+/* smooth color and size change when hovered */
+.grow-button:hover {
+  background-color: #2E8B57;
+  transform: scale(1.1);
+}
+
+/* link hover effect */
+a {
+  color: #0000EE;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #FFA500; /* hover color for assignment */
+}
